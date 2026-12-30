@@ -4,22 +4,23 @@ If the title above still has curly brackets, this is a fresh copy. When the owne
 
 ## How work is done: pstack
 
-This project works the pstack way. All of it is in `.claude/skills/pstack/`: skills, principles and playbooks. Claude Code loads that folder as a plugin. Do not edit it.
+This project works the pstack way. All of it is in `.claude/`: 60 skills, principles among them, and two agents. [pstack.txt](.claude/pstack.txt) lists what belongs to it. Do not edit those files.
 
-- **Building, fixing, designing, testing or releasing anything:** follow `poteto-mode`. The owner starts it with `/pstack:poteto-mode` and the task. If they only wrote the task, do not send them back: read [its SKILL.md](.claude/skills/pstack/skills/poteto-mode/SKILL.md) and follow it.
+- **Building, fixing, designing, testing or releasing anything:** follow `poteto-mode`. The owner starts it with `/poteto-mode` and the task. If they only wrote the task, do not send them back: read [its SKILL.md](.claude/skills/poteto-mode/SKILL.md) and follow it.
 - **A plain question:** just answer it.
-- **Which skill to use:** `/pstack:poteto-help`.
-- **A `/pstack:` command is unknown:** the folder is not trusted yet, or the chat is older than pstack. The files still work, so read them.
+- **Agents:** the owner chose this way of working, so start the agents that its steps ask for. No more than those.
 
-pstack names some tools from Cursor. [Its own page](.claude/skills/pstack/docs/harness/claude-code.md) translates them. In addition:
+pstack names some tools from Cursor. [Its own page](.claude/docs/harness/claude-code.md) translates them. In addition:
 
 | pstack says | Here |
 |---|---|
+| `/pstack:<name>`, `pstack:poteto-agent`, `pstack:comment-sicko` | The same without `pstack:` |
+| `<pstack>` | `.claude/` |
+| `~/.claude/rules/pstack-models.md` | [.claude/rules/pstack-models.md](.claude/rules/pstack-models.md) |
 | `/deslop` | Reread the diff before the commit, and cut what is not needed |
 | `control-ui` | The project's own `verify-*` skill, else Playwright |
 | `control-ui`, for a phone app | The virtual phone in `kits/mobile/`, and a browser copy for looks |
 | `gh pr ...`, when it is refused in the cloud | `gh api` with the same request |
-| `~/.claude/rules/pstack-models.md` | [.claude/rules/pstack-models.md](.claude/rules/pstack-models.md) |
 
 ## Owner rules
 

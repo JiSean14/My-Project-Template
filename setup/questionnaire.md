@@ -22,4 +22,4 @@ Agent: ask everything in one message, in plain words. The owner can say "skip" t
 4. For question 11, follow pstack's `setup-pstack` skill with that budget, but write the result to [.claude/rules/pstack-models.md](../.claude/rules/pstack-models.md). It holds **large** now.
 5. Search `AGENTS.md` and `shared/` for `{{`. In `product.md` none may be left. Those in `tech-stack.md` wait for the first code.
 6. Offer to set up [the cloud environment](cloud-environment.md).
-7. Show the owner how to start: `/pstack:poteto-mode` and their idea. Say that it asks about the idea before it builds, as the [working guide](../shared/working-guide.md) wants.
+7. Show the owner how to start: `/poteto-mode` and their idea. Say that it asks about the idea before it builds, as the [working guide](../shared/working-guide.md) wants.

@@ -8,9 +8,9 @@ The first version of this template had six stages with an approval after each, t
 What that costs: fewer fixed moments where the owner approves, no document for each stage, and more agents, which use more of the allowance. The owner rules in [AGENTS.md](../AGENTS.md) keep the approvals that matter most.
 
 ## pstack is copied into the repository
-From github.com/cursor/plugins, `harness/pstack/claude-code`, commit `af458a9`, version 0.15.51, MIT, with its license. That is the version Cursor makes for Claude Code. Nothing is edited. Only `skills/statechart/scripts/test` is left out: over 400 files that test pstack itself.
+[pstack.txt](../.claude/pstack.txt) says which version, and what belongs to it. It is the one Cursor makes for Claude Code, MIT, with its license in `.claude/LICENSE`. Nothing is edited. Only `skills/statechart/scripts/test` is left out: over 400 files that test pstack itself.
 
-Naming it in `.claude/settings.json` would have been smaller, but a new cloud chat did not install it when that was tried. A copy works everywhere, and changes only when someone runs [update-pstack.sh](../setup/update-pstack.sh).
+Two smaller ways were tried in new cloud chats, and neither loaded: naming the plugin in `.claude/settings.json`, and keeping it as one plugin folder. As ordinary skills it needs no download and no permission. It changes only when someone runs [update-pstack.sh](../setup/update-pstack.sh).
 
 ## The gestures and animations skills
 From github.com/software-mansion-labs/skills, `skills/react-native-best-practices/references`, commit `c957b4e`, unedited, MIT. They make the touch and animation libraries most React Native apps use. pstack has nothing for these.
