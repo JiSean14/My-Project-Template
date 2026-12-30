@@ -1,39 +1,46 @@
 # {{PROJECT_NAME}}
 
-An ICM workspace that takes a product from idea to launch. Folders are the process: each stage reads files, does one job, writes a file, and stops for a check.
+If the title above still has curly brackets, this is a fresh copy. When the owner types `setup`, run [setup/questionnaire.md](setup/questionnaire.md) before anything else.
 
-If the title above still has curly brackets, this is a fresh copy. Run `setup` before anything else.
+## How work is done: pstack
 
-## Folder map
+This project works the pstack way. [.claude/settings.json](.claude/settings.json) loads it as a plugin, with all its skills, principles and playbooks.
 
-| Folder | Holds |
+- **Building, fixing, designing, testing or releasing anything:** follow `poteto-mode`. The owner starts it with `/pstack:poteto-mode` and the task. If they only wrote the task, do not send them back: read `skills/poteto-mode/SKILL.md` in the newest folder under `~/.claude/plugins/cache/cursor-plugins/pstack/`, and follow it.
+- **A plain question:** just answer it.
+- **Which skill to use:** `/pstack:poteto-help`.
+- **pstack is not there:** say so, and run `claude plugin marketplace add cursor/plugins --scope project` and `claude plugin install pstack@cursor-plugins --scope project`. Then a new chat has it. Do not carry on as if it were loaded.
+
+pstack names some tools from Cursor. Its own `docs/harness/claude-code.md` translates them. In addition:
+
+| pstack says | Here |
 |---|---|
-| `stages/` | The pipeline, 01 to 06. One contract (`CONTEXT.md`) and one `output/` each |
-| `shared/` | Rules every run follows: product, tech, code, done, team, launch, and the working guide |
-| `setup/` | First questions, and how to set up a cloud environment |
-| `kits/mobile/` | Only for phone apps: store rules, touch checklist, virtual phone, lessons |
-| `app/` | The code. Made in stage 04 |
-| `_core/` | ICM rules and templates, copied. Do not edit |
-| `_meta/` | Decisions about this workspace, and where copied files came from |
-| `.claude/agents/` | The team: one file per role, with its limits and skills |
-| `.claude/skills/` | Agent skills. The stage contracts say which to read and when |
+| `/deslop` | Reread the diff before the commit, and cut what is not needed |
+| `control-ui` | The project's own `verify-*` skill, else Playwright |
+| `control-ui`, for a phone app | The virtual phone in `kits/mobile/`, and a browser copy for looks |
+| `gh pr ...`, when it is refused in the cloud | `gh api` with the same request |
+| `~/.claude/rules/pstack-models.md` | [.claude/rules/pstack-models.md](.claude/rules/pstack-models.md) |
 
-## Triggers
+## Owner rules
 
-| Keyword | Action |
+These win over pstack wherever the two differ, also for every agent it starts. pstack goes ahead without asking on anything that can be undone. That holds here too, except:
+
+- **Ask first, every time,** before anything that spends money, opens an account, goes public, chooses a permanent ID, or writes to someone outside the project.
+- **The owner approves every merge into `main`.** One branch and one pull request per feature, from the newest `main`. "Merge everything" or "do not stop" covers only what they named. The `Shipping` and `Autopilot-full` playbooks stop before the merge until then.
+- **A noticeable change to how something looks** goes to the owner as a picture before it is built.
+- **Plain words.** The owner may not be an engineer. Leave principle names, playbook names and checklists out of replies to them. Those belong in the pull request.
+- **Never commit** keys, passwords, `.env` files or anyone's private pictures and recordings.
+
+## Where things are
+
+| Place | Holds |
 |---|---|
-| `setup` | Run [setup/questionnaire.md](setup/questionnaire.md) |
-| `status` | List each stage's `output/` files by slug, and say which stage each slug is waiting on |
-
-## Routing
-
-Before any work, read the [working guide](shared/working-guide.md). Then read [CONTEXT.md](CONTEXT.md) to pick a stage, then only that stage's contract and the files it lists. [shared/team.md](shared/team.md) says whether its owner works in this chat or as a separate agent.
-
-## Rules
-
-- A stage does not start until the owner has approved the previous stage's output for that slug.
-- One home per fact. Link to it, do not copy it.
-- Stage folders and files follow `_core/CONVENTIONS.md`. If the `icm-architect` skill suggests different names, keep the ones here.
-- Permanent IDs, public releases and anything that spends money: ask the owner every time.
-- One branch and one pull request into `main` per feature. Start the branch from the newest `main`. Merge only when its checks have passed and the owner has approved the feature, then delete the branch.
-- Never commit keys, passwords, `.env` files or anyone's private pictures and recordings.
+| [shared/product.md](shared/product.md) | What is being built, and for whom |
+| [shared/tech-stack.md](shared/tech-stack.md) | Tools, code folder and the check command |
+| [shared/working-guide.md](shared/working-guide.md) | How work goes with the owner, and lessons. Read it before the first task |
+| [shared/code-rules.md](shared/code-rules.md) | What pstack does not say about code for real users |
+| [shared/launch-checklist.md](shared/launch-checklist.md) | Everything before the public gets it |
+| [shared/decisions.md](shared/decisions.md) | What was decided, and why |
+| [setup/](setup/) | First questions, and the cloud environment |
+| `kits/mobile/` | Only for phone apps. Read its README before touching one |
+| `app/` | The code, once there is some |

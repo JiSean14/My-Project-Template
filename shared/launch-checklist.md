@@ -1,6 +1,6 @@
 # Launch checklist
 
-Everything to do before the public gets it, besides building. Copy it to `stages/06-release/output/[slug]-launch-plan.md` early, take out what does not apply, and tick it there. Prices and rules change: confirm each on its own page.
+Everything to do before the public gets it, besides building. Copy it to `shared/launch-plan.md` early, take out what does not apply, and tick it there. Prices and rules change: confirm each on its own page.
 
 Phone apps also need [store-rules.md](../kits/mobile/store-rules.md).
 
@@ -28,8 +28,8 @@ Phone apps also need [store-rules.md](../kits/mobile/store-rules.md).
 
 ## 4. Security
 
-- [ ] An independent review of the finished product, and of the fixes from earlier reviews. *`security-reviewer`*
-- [ ] Try to break into our own test copy: read someone else's data, get something for free, repeat a payment, use an old sign-in. Read the host's rules first. *`security-reviewer`*
+- [ ] An independent review of the finished product, and of the fixes from earlier reviews. *A separate agent*
+- [ ] Try to break into our own test copy: read someone else's data, get something for free, repeat a payment, use an old sign-in. Read the host's rules first. *A separate agent*
 - [ ] Search the code and its history for secrets, and turn on GitHub's secret scanning. *Claude and owner*
 - [ ] Check packages with known problems, and whether they reach the shipped product. *Claude*
 - [ ] Load test the test copy once, with made-up people. Nothing may be lost or counted twice. *Claude*
@@ -50,7 +50,7 @@ Claude is not a lawyer. It drafts, and someone who knows the law of the owner's 
 
 ## 6. Launch
 
-- [ ] Full test of the finished version on the devices it is for. *`qa-engineer`*
+- [ ] Full test of the finished version on the devices it is for. *A separate agent*
 - [ ] Know how to go back to the version before. *Claude*
 - [ ] A few people first, then everyone. *Owner approves*
 - [ ] In the first week, look daily at crashes, errors and support messages. *Owner and Claude*

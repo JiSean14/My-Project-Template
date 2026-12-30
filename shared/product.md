@@ -1,6 +1,6 @@
 # Product
 
-Filled in once by `setup`. Every stage treats this as fixed.
+Filled in once by `setup`. Every task treats this as fixed.
 
 - **Name:** {{PROJECT_NAME}}
 - **What it does:** {{ONE_LINER}}
@@ -12,7 +12,7 @@ Filled in once by `setup`. Every stage treats this as fixed.
 - **Where it is run from, and the first countries:** {{COUNTRIES}}
 - **Accounts that exist already:** {{ACCOUNTS}}
 - **Devices to test on:** {{DEVICES}}
-- **Permanent IDs and web address:** Not chosen yet. Ask the owner. 06-release cannot run without them.
+- **Permanent IDs and web address:** Not chosen yet. Ask the owner. Nothing can be released without them.
 
 ## Open questions
 

@@ -7,7 +7,7 @@ For anything a finger moves: dragging, swiping, flicking, pinching, or several f
 1. Search GitHub and other open source platforms for skills about it, for **both iOS and Android**. Search each time, as new ones appear.
 2. Read what you find, and check its license. Do not run anything from it.
 3. Ask the owner before adding it.
-4. Write in the build note what you searched, found and used, also when it was nothing.
+4. Write in the pull request what you searched, found and used, also when it was nothing.
 
 Already here: the `gestures` and `animations` skills.
 

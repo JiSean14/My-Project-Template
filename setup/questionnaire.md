@@ -12,12 +12,14 @@ Agent: ask everything in one message, in plain words. The owner can say "skip" t
 8. Which country do you run it from, and where should it start? `{{COUNTRIES}}`
 9. Which accounts do you have already, such as GitHub, a store or hosting? Names only, never passwords. `{{ACCOUNTS}}`
 10. What can you test on? `{{DEVICES}}`
+11. How much thinking should pstack use? **Large** is its own default and uses the most of your allowance. **Medium** and **small** use less.
 
 ## After the answers
 
 1. Put the project's name in the title of [AGENTS.md](../AGENTS.md), and take out the line below it about a fresh copy. Replace [README.md](../README.md) with a short one for this project.
 2. **Phone app:** follow "First steps" in [the mobile kit](../kits/mobile/README.md).
 3. **Anything else:** ask the owner, then run `setup/remove-mobile-kit.sh`. It deletes the phone parts and the lines that point to them.
-4. Search `AGENTS.md` and `shared/` for `{{`. In `product.md` none may be left. Those in `tech-stack.md` wait for stage 03.
-5. Offer to set up [the cloud environment](cloud-environment.md).
-6. Tell the owner the next step is [01-shape](../stages/01-shape/CONTEXT.md) with the slug `mvp`.
+4. For question 11, follow pstack's `setup-pstack` skill with that budget, but write the result to [.claude/rules/pstack-models.md](../.claude/rules/pstack-models.md). It holds **large** now.
+5. Search `AGENTS.md` and `shared/` for `{{`. In `product.md` none may be left. Those in `tech-stack.md` wait for the first code.
+6. Offer to set up [the cloud environment](cloud-environment.md).
+7. Show the owner how to start: `/pstack:poteto-mode` and their idea. Say that it asks about the idea before it builds, as the [working guide](../shared/working-guide.md) wants.

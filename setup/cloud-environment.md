@@ -5,7 +5,7 @@ For work in Claude Code on the web. The environment is a setting of your Claude 
 ## One for each project
 
 - **Name:** the project's name. Its keys are then not shared with other projects.
-- **Network:** limited. Package registries are allowed already. Add a website only when the work needs it.
+- **Network:** limited. Package registries and GitHub, where pstack comes from, are allowed already. Add a website only when the work needs it.
 - **Keys:** through the secure form only. Never in the chat, the repository, the environment's variables or its setup script. Those can be read.
 - **Setup script:** only if installing takes long in every new chat.
 

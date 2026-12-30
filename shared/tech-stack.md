@@ -1,6 +1,6 @@
 # Tech stack
 
-Filled in by stage 03, then kept true.
+Filled in when the first code is designed, then kept true.
 
 A phone app starts from [the mobile kit](../kits/mobile/README.md).
 

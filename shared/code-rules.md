@@ -1,6 +1,6 @@
 # Code rules
 
-If the code folder has its own `AGENTS.md`, that covers its tools. These are the additions.
+pstack's principles cover how code is shaped. These cover the people who use it. If the code folder has its own `AGENTS.md`, that covers its tools.
 
 - Colors, spacing and fonts come from the theme file. No hard-coded values in screens.
 - Every screen handles loading, empty, error and offline, where they can occur.
@@ -10,4 +10,4 @@ If the code folder has its own `AGENTS.md`, that covers its tools. These are the
 - Ask for a permission at the moment it is needed, never when the app opens.
 - Counting money or usage is one step on the server, so a repeat or a lost answer never counts twice.
 - Work that cannot reach the promised quality fails and says so. It never quietly gives something poorer.
-- A new dependency needs a one-line reason in the build note.
+- A new dependency needs a one-line reason in the pull request.

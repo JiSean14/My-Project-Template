@@ -5,7 +5,7 @@ Only for phone apps. It adds to the rules in `shared/` and does not replace them
 ## First steps
 
 1. Install the Expo plugin for this project: `claude plugin install expo@claude-plugins-official --scope project`, then start a new chat. It brings the skills named below.
-2. In stage 04, make the app in `app/` with Expo's own starter. That also writes `app/AGENTS.md` with Expo's current commands.
+2. When the first code is due, make the app in `app/` with Expo's own starter. That also writes `app/AGENTS.md` with Expo's current commands.
 3. Copy `tests/worklets.test.ts` to `app/src/`, and the other two files in `tests/` to `app/test-support/`. It finds a mistake that closes the app while a finger moves. It needs `@babel/core` and its types.
 4. Allow these websites in the [cloud environment](../../setup/cloud-environment.md): `api.expo.dev`, `expo.dev`, `docs.expo.dev`, `mcp.expo.dev`, `reactnative.dev`. For quick updates, save an Expo key for `api.expo.dev`.
 
@@ -18,19 +18,18 @@ Only for phone apps. It adds to the rules in `shared/` and does not replace them
 | [virtual-phone/](virtual-phone/) | Using the app on a virtual Android phone on GitHub |
 | [tests/](tests/) | The worklet test from step 3 |
 
-## Skills for each role
+## Expo skills for each job
 
-From the Expo plugin, unless it says otherwise. Load only what the task needs.
+pstack knows nothing about phones, so load these next to it. Only what the task needs, also for agents that pstack starts.
 
-| Role | Always | When needed |
-|---|---|---|
-| `solution-architect` | `expo-overview` | `expo-project-structure`, `expo-data-fetching`, `expo-examples`, `eas-hosting`, `expo-module` |
-| `ux-designer` | `expo-native-ui` | `expo-design-system`, `expo-animation` |
-| `frontend-engineer` | `expo-overview`, `expo-router`, `expo-ui` | `expo-native-ui`, `expo-design-system`, `expo-data-fetching`, `expo-dev-client`, `expo-module`, `expo-upgrade`. `gestures` and `animations`, already in this repository |
-| `backend-engineer` | | `eas-hosting`, `expo-examples` |
-| `data-engineer` | | `eas-observe`, `eas-update-insights` |
-| `qa-engineer` | | `eas-simulator` (uses the Expo account, so ask first), `expo-dev-client` |
-| `release-manager` | `eas-app-stores` | `eas-update`, `eas-update-insights`, `eas-workflows`, `expo-dev-client` |
+| Job | Skills from the Expo plugin |
+|---|---|
+| Choosing how it is built | `expo-overview`, `expo-project-structure`, `expo-data-fetching`, `expo-examples` |
+| Designing screens | `expo-native-ui`, `expo-design-system`, `expo-animation` |
+| Building screens | `expo-router`, `expo-ui`, `expo-dev-client`, `expo-module`, `expo-upgrade`, and `gestures` and `animations` from this repository |
+| Server | `eas-hosting` |
+| Testing | `eas-simulator` (uses the Expo account, so ask first) |
+| Releasing | `eas-app-stores`, `eas-update`, `eas-update-insights`, `eas-observe`, `eas-workflows` |
 
 ## Extra rules
 
