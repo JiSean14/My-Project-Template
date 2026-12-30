@@ -1,6 +1,6 @@
 # Mobile kit
 
-Only for phone apps. It adds to the rules in `shared/` and does not replace them. The tools here are for **Expo (React Native)**, one codebase for iPhone and Android that needs no Mac to build. Another choice needs its own reason in [decisions.md](../../_meta/decisions.md).
+Only for phone apps. It adds to the rules in `shared/` and does not replace them. The tools here are for **Expo (React Native)**, one codebase for iPhone and Android that needs no Mac to build. Another choice needs its own reason in [decisions.md](../../shared/decisions.md).
 
 ## First steps
 
