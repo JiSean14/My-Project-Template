@@ -4,14 +4,14 @@ If the title above still has curly brackets, this is a fresh copy. When the owne
 
 ## How work is done: pstack
 
-This project works the pstack way. [.claude/settings.json](.claude/settings.json) loads it as a plugin, with all its skills, principles and playbooks.
+This project works the pstack way. All of it is in `.claude/skills/pstack/`: skills, principles and playbooks. Claude Code loads that folder as a plugin. Do not edit it.
 
-- **Building, fixing, designing, testing or releasing anything:** follow `poteto-mode`. The owner starts it with `/pstack:poteto-mode` and the task. If they only wrote the task, do not send them back: read `skills/poteto-mode/SKILL.md` in the newest folder under `~/.claude/plugins/cache/cursor-plugins/pstack/`, and follow it.
+- **Building, fixing, designing, testing or releasing anything:** follow `poteto-mode`. The owner starts it with `/pstack:poteto-mode` and the task. If they only wrote the task, do not send them back: read [its SKILL.md](.claude/skills/pstack/skills/poteto-mode/SKILL.md) and follow it.
 - **A plain question:** just answer it.
 - **Which skill to use:** `/pstack:poteto-help`.
-- **pstack is not there:** say so, and run `claude plugin marketplace add cursor/plugins --scope project` and `claude plugin install pstack@cursor-plugins --scope project`. Then a new chat has it. Do not carry on as if it were loaded.
+- **A `/pstack:` command is unknown:** the folder is not trusted yet, or the chat is older than pstack. The files still work, so read them.
 
-pstack names some tools from Cursor. Its own `docs/harness/claude-code.md` translates them. In addition:
+pstack names some tools from Cursor. [Its own page](.claude/skills/pstack/docs/harness/claude-code.md) translates them. In addition:
 
 | pstack says | Here |
 |---|---|

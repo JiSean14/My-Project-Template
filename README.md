@@ -5,7 +5,7 @@ A starting point for building a product with Claude Code, the [pstack](https://g
 ## Start a new project
 
 1. On GitHub, choose **Use this template**, then **Create a new repository**. If the button is missing, turn on **Template repository** in this repository's settings.
-2. Open the new repository in Claude Code. If it asks whether to trust the folder or the `pstack` plugin, say yes.
+2. Open the new repository in Claude Code. If it asks whether to trust the folder, say yes. Otherwise the commands below are missing.
 3. Type `setup`. Claude asks a few questions and fills in the rest.
 
 ## Every day
@@ -33,7 +33,7 @@ It picks the right way to work, does it, checks it, and opens a pull request. Yo
 | Place | For |
 |---|---|
 | [AGENTS.md](AGENTS.md) | The main instructions: pstack, and your own rules on top |
-| [.claude/settings.json](.claude/settings.json) | Loads pstack. A new cloud chat gets its newest version |
+| [.claude/skills/pstack/](.claude/skills/pstack/) | All of pstack, with its own [guide](.claude/skills/pstack/docs/guide/README.md) |
 | [shared/](shared/) | Product, tools, code rules, working guide, launch checklist, decisions |
 | [setup/](setup/) | First questions, and the cloud environment |
 | [kits/mobile/](kits/mobile/README.md) | Only for phone apps. `setup` removes it if you do not need it |
