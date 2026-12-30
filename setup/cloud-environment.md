@@ -18,4 +18,4 @@ Choose this environment and the `main` branch each time you start a chat.
 - `gh api` works there. `gh pr` and `gh run` may not.
 - Deleting a branch may be refused. The owner then does it on the repository's branches page.
 - GitHub runs checks for free in a public repository. In a private one they use up free minutes. Mac machines use far more than others.
-- A phone simulator does not run there. GitHub's machines can run one: see [the mobile kit](../kits/mobile/README.md).
+- A phone simulator does not run there. GitHub's machines can run one, as [the mobile kit](../kits/mobile/README.md) explains.

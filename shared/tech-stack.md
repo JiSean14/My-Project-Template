@@ -1,6 +1,8 @@
 # Tech stack
 
-Filled in by stage 03, then kept true. A phone app starts from [the mobile kit](../kits/mobile/README.md).
+Filled in by stage 03, then kept true.
+
+A phone app starts from [the mobile kit](../kits/mobile/README.md).
 
 | Part | Choice | Why, and when it was chosen |
 |---|---|---|

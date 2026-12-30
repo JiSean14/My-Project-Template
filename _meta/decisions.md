@@ -15,7 +15,9 @@ It installs into the home folder, which is new in every cloud chat, and its plan
 Makers who need the owner work in the main chat. Code review, QA and security always run separately, so nobody clears their own work. It is a judgment, not something measured here. Independent reviews have since found mistakes the makers had missed.
 
 ## Touch and movement: two parts of Software Mansion's skill
-They make the touch and animation libraries most React Native apps use. Only `gestures` and `animations` were copied. What we learned ourselves is in the [touch checklist](../kits/mobile/touch-checklist.md).
+They make the touch and animation libraries most React Native apps use. Only `gestures` and `animations` were copied.
+
+What we learned ourselves is in the [touch checklist](../kits/mobile/touch-checklist.md).
 
 ## Mobile parts in a kit of their own
 So that a project that is not a phone app can delete them in one go. The two skills stay in `.claude/skills/`, because Claude finds skills only there.

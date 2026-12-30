@@ -1,6 +1,8 @@
 # Launch checklist
 
-Everything to do before the public gets it, besides building. Copy it to `stages/06-release/output/[slug]-launch-plan.md` early, take out what does not apply, and tick it there. Prices and rules change: confirm each on its own page. Phone apps also need [store-rules.md](../kits/mobile/store-rules.md).
+Everything to do before the public gets it, besides building. Copy it to `stages/06-release/output/[slug]-launch-plan.md` early, take out what does not apply, and tick it there. Prices and rules change: confirm each on its own page.
+
+Phone apps also need [store-rules.md](../kits/mobile/store-rules.md).
 
 ## 1. Start early, free
 
