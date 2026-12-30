@@ -4,7 +4,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 rm -rf kits .claude/skills/gestures .claude/skills/animations .github/workflows/virtual-phone.yml
-grep -rlE 'kits/mobile' AGENTS.md README.md shared setup stages .claude/agents _meta --include='*.md' | while read -r file; do
+grep -rlE 'kits/mobile' AGENTS.md README.md docs shared setup --include='*.md' | while read -r file; do
   sed -i.bak '/kits\/mobile/d' "$file" && rm "$file.bak"
 done
 rm setup/remove-mobile-kit.sh
