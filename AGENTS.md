@@ -32,11 +32,24 @@ These win over pstack wherever the two differ, also for every agent it starts. p
 - **Plain words.** The owner may not be an engineer. Leave principle names, playbook names and checklists out of replies to them. Those belong in the pull request.
 - **Never commit** keys, passwords, `.env` files or anyone's private pictures and recordings.
 
+## Project documents
+
+pstack describes each change in its pull request. The three pages in `docs/` describe the whole product.
+
+1. **A new product or a big feature:** update the brief and the design first, and wait for the owner's approval before building. This holds even where pstack would go ahead.
+2. **A change to a screen, the data or how parts fit together** updates the matching page in the same pull request.
+3. **The pages say how things are now.** Rewrite and take out, never add a history. Git has that.
+4. **A small fix** that changes none of this needs no document.
+
+What was tried and tested goes in the pull request. What stays open goes under "Known limits" in the architecture.
+
 ## Where things are
 
 | Place | Holds |
 |---|---|
-| [shared/product.md](shared/product.md) | What is being built, and for whom |
+| [docs/product-brief.md](docs/product-brief.md) | What is being built, for whom, and what is left out |
+| [docs/design.md](docs/design.md) | What each screen does, how it looks, and the checks it must pass |
+| [docs/architecture.md](docs/architecture.md) | How the parts fit together, what data is kept, and known limits |
 | [shared/tech-stack.md](shared/tech-stack.md) | Tools, code folder and the check command |
 | [shared/working-guide.md](shared/working-guide.md) | How work goes with the owner, and lessons. Read it before the first task |
 | [shared/code-rules.md](shared/code-rules.md) | What pstack does not say about code for real users |

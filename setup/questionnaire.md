@@ -1,6 +1,6 @@
 # Setup questionnaire
 
-Agent: ask everything in one message, in plain words. The owner can say "skip" to take the default. Write the answers into [shared/product.md](../shared/product.md), replacing each placeholder.
+Agent: ask everything in one message, in plain words. The owner can say "skip" to take the default. Write the answers into [docs/product-brief.md](../docs/product-brief.md), replacing each placeholder.
 
 1. What is the project called? `{{PROJECT_NAME}}`
 2. What does it do, in one sentence? `{{ONE_LINER}}`
@@ -20,6 +20,6 @@ Agent: ask everything in one message, in plain words. The owner can say "skip" t
 2. **Phone app:** follow "First steps" in [the mobile kit](../kits/mobile/README.md).
 3. **Anything else:** ask the owner, then run `setup/remove-mobile-kit.sh`. It deletes the phone parts and the lines that point to them.
 4. For question 11, follow pstack's `setup-pstack` skill with that budget, but write the result to [.claude/rules/pstack-models.md](../.claude/rules/pstack-models.md). It holds **large** now.
-5. Search `AGENTS.md` and `shared/` for `{{`. In `product.md` none may be left. Those in `tech-stack.md` wait for the first code.
+5. Search `AGENTS.md`, `docs/` and `shared/` for `{{`. In `product-brief.md` none may be left. The lines in _italics_ in `docs/` stay until there is something to write. Those in `tech-stack.md` wait for the first code.
 6. Offer to set up [the cloud environment](cloud-environment.md).
-7. Show the owner how to start: `/poteto-mode` and their idea. Say that it asks about the idea before it builds, as the [working guide](../shared/working-guide.md) wants.
+7. Show the owner how to start: `/poteto-mode` and their idea. Say that it asks about the idea, then shows them the brief and the design to approve, before it builds.

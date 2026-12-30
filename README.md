@@ -16,7 +16,7 @@ Start a task with `/poteto-mode` and say what you want:
 /poteto-mode the list jumps when I open it. show me it happening first, then fix it.
 ```
 
-It picks the right way to work, does it, checks it, and opens a pull request. You approve before anything is merged.
+It picks the right way to work, does it, checks it, and opens a pull request. You approve before anything is merged. For something big, you first approve its brief and design.
 
 | Type | For |
 |---|---|
@@ -34,7 +34,8 @@ It picks the right way to work, does it, checks it, and opens a pull request. Yo
 |---|---|
 | [AGENTS.md](AGENTS.md) | The main instructions: pstack, and your own rules on top |
 | [.claude/](.claude/) | All of pstack, with its own [guide](.claude/docs/guide/README.md) |
-| [shared/](shared/) | Product, tools, code rules, working guide, launch checklist, decisions |
+| [docs/](docs/) | The project's own documents: brief, design and architecture |
+| [shared/](shared/) | Tools, code rules, working guide, launch checklist, decisions |
 | [setup/](setup/) | First questions, and the cloud environment |
 | [kits/mobile/](kits/mobile/README.md) | Only for phone apps. `setup` removes it if you do not need it |
 
