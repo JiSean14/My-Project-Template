@@ -1,0 +1,22 @@
+# Secrets, anywhere in the repository. An example file without real values is fine.
+.env*
+!.env.example
+*.p8
+*.p12
+*.pem
+*.key
+*.jks
+*.keystore
+*.mobileprovision
+credentials.json
+# Keys that Google downloads as .json. Put "service-account" in the name of each one you make.
+*service-account*.json
+*service_account*.json
+client_secret*.json
+google-services.json
+GoogleService-Info.plist
+
+.DS_Store
+
+node_modules/
+__pycache__/

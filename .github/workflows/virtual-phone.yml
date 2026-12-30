@@ -1,0 +1,46 @@
+# Uses an app on a virtual Android phone. Only for phone apps, and starts only when asked. See kits/mobile/README.md.
+# Without an app it tries the tools on Android's own Settings.
+name: Virtual phone
+
+on:
+  workflow_dispatch:
+    inputs:
+      artifact:
+        description: Name of the build to try, as another workflow uploaded it. Empty for Android's own Settings
+      id:
+        description: The app's ID, such as com.example.app
+      words:
+        description: Words on its first screen
+      script:
+        description: The script that uses it
+        default: kits/mobile/virtual-phone/try-it.py
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  phone:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ARTIFACT: ${{ inputs.artifact }}
+      ID: ${{ inputs.id }}
+      WORDS: ${{ inputs.words }}
+      SCRIPT: ${{ inputs.script }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: kits/mobile/virtual-phone/start.sh
+        timeout-minutes: 20
+      - name: Install and open the newest build
+        if: inputs.artifact
+        run: |
+          newest=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=$ARTIFACT&per_page=1" --jq '.artifacts[0].id')
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$newest/zip" > build.zip && unzip -q build.zip -d build
+          kits/mobile/virtual-phone/open-app.sh "$(find build -name '*.apk' | head -1)" "$ID" "$WORDS"
+      - name: Use it
+        run: |
+          (command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)) >/dev/null
+          pip install --quiet --break-system-packages pillow
+          python3 -u "$SCRIPT"
